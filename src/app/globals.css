@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fog: #eef1f4;
+  --color-paper: #ffffff;
+  --color-ink: #14213d;
+  --color-ink-2: #4a5672;
+  --color-ink-3: #7b869c;
+  --color-line: #d5dbe5;
+  --color-insider: #0e8c7e;
+  --color-congress: #c7840a;
+  --color-activist: #6a4fd6;
+  --color-news: #4f79b5;
+  --color-up: #13804f;
+  --color-down: #c2362b;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display-serif), Georgia, serif;
+  --radius-panel: 14px;
+}
+
+html {
+  background: var(--color-fog);
+  color: var(--color-ink);
+  font-feature-settings: "tnum" 1, "ss01" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 100vh;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-activist);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.panel {
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-panel);
+}
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.02;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-particle {
+    display: none;
+  }
+}

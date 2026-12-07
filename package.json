@@ -1,0 +1,38 @@
+{
+  "name": "shadow-alpha",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Follow the money insiders and politicians put into stocks, see the evidence behind every pick, and paper-test it with $1,000.",
+  "scripts": {
+    "dev": "next dev",
+    "dev:fixtures": "SHADOW_ALPHA_FIXTURES=1 next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "backfill": "tsx scripts/backfill.ts"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "@fontsource/instrument-serif": "^5.3.1",
+    "fast-xml-parser": "^5.12.1",
+    "geist": "^1.9.2",
+    "lucide-react": "^1.88.0",
+    "motion": "^15.0.1",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
