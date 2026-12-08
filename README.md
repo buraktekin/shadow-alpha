@@ -1,5 +1,7 @@
 # shadow-alpha
 
+<img width="2880" height="1398" alt="Kapture 2026-12-09 at 00 11 44" src="https://github.com/user-attachments/assets/fc4e0e76-5dc7-4d1a-b693-390dc10dd3c5" />
+
 Follow the money that moves first. shadow-alpha reads public disclosures of **insiders buying their own company's stock**, **members of Congress trading**, and **activists taking stakes**, turns them into ranked stock suggestions, and shows the full path from each disclosure to the pick. A built-in **$1,000 paper test** lets anyone split imaginary money across the picks, lock in real prices, and watch it against the S&P 500 in the following days.
 
 > Research tool, not investment advice. The $1,000 is imaginary.
